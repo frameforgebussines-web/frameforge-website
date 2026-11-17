@@ -77,13 +77,13 @@
     <form id="contactForm"><input type="text" id="name" name="name" placeholder="Dein Name oder Unternehmen" autocomplete="organization" required><input type="email" id="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" required><select id="package" name="package" required><option value="">Welches Angebot interessiert dich?</option><option value="Single Reel – CHF 30">Einzelnes Reel – CHF 30</option><option value="Instagram Start – CHF 500">Instagram Start – CHF 500</option><option value="Individuelle Anfrage">Individuelle Anfrage</option></select><textarea id="message" name="message" placeholder="Erzähl uns kurz von deinem Unternehmen und deiner Idee." required></textarea><button type="submit" class="button button-primary">Anfrage per E-Mail vorbereiten</button><p class="form-note">Das Formular öffnet dein E-Mail-Programm mit einer vorbereiteten Nachricht. Es überträgt keine Daten direkt an einen Server.</p></form>
   </div></div></section>
 </main>
-<footer><div class="container footer-content"><a href="#start" class="logo">FRAME<span>FORGE</span></a><p>KI-gestützter Social-Media-Content · Schweiz</p><a href="mailto:FrameForge.business@gmail.com">Kontakt per E-Mail</a><p>© <span id="year"></span> FrameForge</p></div></footer>
+<footer><div class="container footer-content"><a href="#start" class="logo">FRAME<span>FORGE</span></a><p>KI-gestützter Social-Media-Content · Schweiz</p><a href="mailto:frameforge.bussines@gmail.com">Kontakt per E-Mail</a><p>© <span id="year"></span> FrameForge</p></div></footer>
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
   document.querySelectorAll("[data-package]").forEach(button => button.addEventListener("click", () => {document.getElementById("package").value = button.dataset.package;}));
   document.getElementById("contactForm").addEventListener("submit", function(event) {
     event.preventDefault();
-    const businessEmail = "FrameForge.business@gmail.com";
+    const businessEmail = "frameforge.bussines@gmail.com";
     const name = document.getElementById("name").value.trim();
     const customerEmail = document.getElementById("email").value.trim();
     const selectedPackage = document.getElementById("package").value;
