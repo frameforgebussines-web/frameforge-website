@@ -33,8 +33,8 @@
     .btn-line{border:1.5px solid var(--wood);color:var(--wood)}
     .hero-art{aspect-ratio:4/5;border-radius:18px;background:
       repeating-linear-gradient(95deg,rgba(255,255,255,.05) 0 6px,rgba(0,0,0,.04) 6px 13px),
-      linear-gradient(160deg,#b98352,#7a4b28 70%,#5e3b1f);box-shadow:0 24px 60px rgba(94,59,31,.25);display:flex;align-items:flex-end;padding:26px}
-    .hero-art span{background:rgba(255,253,249,.92);padding:14px 18px;border-radius:10px;font-size:.95rem}
+      url('https://images.unsplash.com/photo-1547609434-b732edfee020?auto=format&fit=crop&w=900&q=70') center/cover,linear-gradient(160deg,#b98352,#7a4b28 70%,#5e3b1f);box-shadow:0 24px 60px rgba(94,59,31,.25);display:flex;align-items:flex-end;padding:26px}
+    .hero-art span{font-family:Arial,Helvetica,sans-serif;background:rgba(255,253,249,.92);padding:14px 18px;border-radius:10px;font-size:.95rem}
     section{padding:80px 0}
     .head{max-width:620px;margin-bottom:40px}.head h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin-bottom:12px}.head p{color:var(--muted)}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -43,13 +43,13 @@
     .card h3{font-size:1.2rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.97rem}
     .about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-    .about-art{aspect-ratio:1/1;border-radius:18px;background:radial-gradient(circle at 30% 30%,#d8b88f,#a7713f 60%,#6d4424)}
+    .about-art{aspect-ratio:1/1;border-radius:18px;background:url('https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&fit=crop&w=900&q=70') center/cover,radial-gradient(circle at 30% 30%,#d8b88f,#a7713f 60%,#6d4424)}
     .facts{display:flex;gap:30px;margin-top:26px;font-family:Arial,Helvetica,sans-serif}
     .facts div strong{display:block;font-size:1.6rem;color:var(--wood);font-family:Georgia,serif}.facts div{font-size:.85rem;color:var(--muted)}
     .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .project{border-radius:14px;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
     .project .img{aspect-ratio:4/3}
-    .p1 .img{background:linear-gradient(135deg,#c89a6a,#8a5a32)}.p2 .img{background:linear-gradient(135deg,#a9b59a,#4f6b4a)}.p3 .img{background:linear-gradient(135deg,#d9c3a5,#a07850)}
+    .p1 .img{background:url('https://images.unsplash.com/photo-1504624720567-64a41aa25d70?auto=format&fit=crop&w=700&q=70') center/cover,linear-gradient(135deg,#c89a6a,#8a5a32)}.p2 .img{background:url('https://images.unsplash.com/photo-1754415266974-404a215e6c62?auto=format&fit=crop&w=700&q=70') center/cover,linear-gradient(135deg,#a9b59a,#4f6b4a)}.p3 .img{background:url('https://images.unsplash.com/photo-1759523121247-76be6b3490b2?auto=format&fit=crop&w=700&q=70') center/cover,linear-gradient(135deg,#d9c3a5,#a07850)}
     .project div:last-child{padding:18px}.project h3{font-size:1.05rem}.project p{font-size:.9rem;color:var(--muted)}
     .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
     .box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px}
@@ -62,7 +62,7 @@
   </style>
 </head>
 <body>
-  <div class="demo-bar">Beispiel-Website von FrameForge · «Schreinerei Lindenholz» ist ein erfundener Betrieb, alle Angaben sind Platzhalter. <a href="../">Zurück zu FrameForge</a></div>
+  <div class="demo-bar">Beispiel-Website von FrameForge · «Schreinerei Lindenholz» ist ein erfundener Betrieb, alle Angaben sind erfunden, Fotos von Unsplash. <a href="../">Zurück zu FrameForge</a></div>
 
   <header><nav class="wrap">
     <a href="#top" class="brand">Schreinerei Lindenholz<small>Holz · Handwerk · seit Generationen</small></a>
@@ -77,11 +77,11 @@
         <p>Von der Einbauküche bis zum Massivholztisch: Wir planen, fertigen und montieren alles aus einer Hand, in unserer eigenen Werkstatt.</p>
         <div class="btns"><a href="#kontakt" class="btn btn-main">Offerte anfragen</a><a href="#projekte" class="btn btn-line">Projekte ansehen</a></div>
       </div>
-      <div class="hero-art"><span>Platzhalter für ein Foto aus der Werkstatt</span></div>
+      <div class="hero-art" role="img" aria-label="Schreiner bei der Arbeit in der Werkstatt"><span>Alles aus unserer eigenen Werkstatt</span></div>
     </div></section>
 
     <section id="leistungen"><div class="wrap">
-      <div class="head"><div class="kicker">Leistungen</div><h2>Was wir für Sie machen</h2><p>Hier stehen später die echten Angebote des Betriebs, kurz und verständlich.</p></div>
+      <div class="head"><div class="kicker">Leistungen</div><h2>Was wir für Sie machen</h2><p>Von der ersten Skizze bis zur Montage bei Ihnen zu Hause.</p></div>
       <div class="cards">
         <article class="card"><div class="ico">🪵</div><h3>Möbel nach Mass</h3><p>Tische, Regale und Schränke, genau auf Ihren Raum abgestimmt.</p></article>
         <article class="card"><div class="ico">🍳</div><h3>Küchen &amp; Innenausbau</h3><p>Planung und Montage von Küchen, Einbauschränken und Wandverkleidungen.</p></article>
@@ -90,21 +90,21 @@
     </div></section>
 
     <section class="about" id="ueber-uns"><div class="wrap about-grid">
-      <div class="about-art" role="img" aria-label="Platzhalter für ein Teamfoto"></div>
+      <div class="about-art" role="img" aria-label="Holz wird für ein neues Möbelstück angezeichnet"></div>
       <div>
         <div class="kicker">Über uns</div>
         <h2 style="font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin-bottom:14px">Ein kleines Team mit viel Liebe zum Detail.</h2>
-        <p style="color:var(--muted)">In diesem Bereich erzählt der Betrieb seine Geschichte: Wer steht hinter der Firma, was ist ihm wichtig, was unterscheidet ihn von anderen? Kunden wollen wissen, mit wem sie es zu tun haben.</p>
-        <div class="facts"><div><strong>00</strong>Jahre Erfahrung</div><div><strong>00</strong>Mitarbeitende</div><div><strong>1</strong>eigene Werkstatt</div></div>
+        <p style="color:var(--muted)">Seit drei Generationen arbeiten wir mit Holz aus der Region. Wir beraten Sie persönlich, planen jedes Stück mit Ihnen zusammen und bauen es von Hand in unserer Werkstatt. Gute Arbeit soll Jahrzehnte halten.</p>
+        <div class="facts"><div><strong>45</strong>Jahre Erfahrung</div><div><strong>6</strong>Mitarbeitende</div><div><strong>1</strong>eigene Werkstatt</div></div>
       </div>
     </div></section>
 
     <section id="projekte"><div class="wrap">
-      <div class="head"><div class="kicker">Projekte</div><h2>Ausgewählte Arbeiten</h2><p>Hier zeigt der Betrieb echte Fotos seiner Arbeiten. Die Farbflächen sind Platzhalter.</p></div>
+      <div class="head"><div class="kicker">Projekte</div><h2>Ausgewählte Arbeiten</h2><p>Ein kleiner Einblick in Arbeiten der letzten Jahre.</p></div>
       <div class="projects">
-        <article class="project p1"><div class="img"></div><div><h3>Massivholz-Esstisch</h3><p>Platzhalter für ein Projektfoto</p></div></article>
-        <article class="project p2"><div class="img"></div><div><h3>Einbauküche</h3><p>Platzhalter für ein Projektfoto</p></div></article>
-        <article class="project p3"><div class="img"></div><div><h3>Garderobe nach Mass</h3><p>Platzhalter für ein Projektfoto</p></div></article>
+        <article class="project p1"><div class="img"></div><div><h3>Massivholz-Esstisch</h3><p>Eiche geölt, für sechs Personen</p></div></article>
+        <article class="project p2"><div class="img"></div><div><h3>Landhaus-Küche</h3><p>Planung, Fertigung und Montage</p></div></article>
+        <article class="project p3"><div class="img"></div><div><h3>Handarbeit im Detail</h3><p>Verbindungen von Hand gestemmt</p></div></article>
       </div>
     </div></section>
 
@@ -115,7 +115,7 @@
           <h3>So erreichen Sie uns</h3>
           <p>Schreinerei Lindenholz (Beispiel)<br>Musterstrasse 1<br>8000 Musterort</p>
           <p style="margin-top:12px">Telefon: 000 000 00 00<br>E-Mail: info@beispiel.ch</p>
-          <div class="map">Platzhalter für eine Karte</div>
+          <a class="btn btn-main" style="margin-top:18px;font-family:Arial,Helvetica,sans-serif" href="#kontakt">Route planen</a>
         </div>
         <div class="box">
           <h3>Öffnungszeiten</h3>

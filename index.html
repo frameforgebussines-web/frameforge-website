@@ -47,8 +47,7 @@
     </div>
     <div class="preview" id="beispiel">
       <a href="beispiel/" class="preview-shot" aria-label="Beispiel-Website öffnen"><img src="beispiel/vorschau.jpg" alt="Vorschau der Beispiel-Website «Schreinerei Lindenholz»" width="1280" height="800" loading="lazy"></a>
-      <div><div class="eyebrow" style="margin-bottom:10px">Beispiel</div><h3>So könnte deine Website aussehen.</h3><p>Eine Beispiel-Website für einen erfundenen Handwerksbetrieb: Leistungen, Über uns, Projekte, Öffnungszeiten und Kontakt. Übersichtlich und für Handys optimiert.</p><a href="beispiel/" class="button button-primary">Beispiel öffnen</a></div>
-    </div>
+      <div><div class="eyebrow" style="margin-bottom:10px">Beispiele</div><h3>So könnte deine Website aussehen.</h3><p>Zwei Beispiel-Websites für erfundene Betriebe: eine Schreinerei und ein Restaurant. Mit Leistungen oder Speisekarte, Über uns, Bildern, Öffnungszeiten und Kontakt. Übersichtlich und für Handys optimiert.</p><div class="hero-buttons" style="margin-top:0"><a href="beispiel/" class="button button-primary">Schreinerei ansehen</a><a href="beispiel-restaurant/" class="button button-secondary">Restaurant ansehen</a></div></div></div>
   </div></section>
   <section class="stats" id="warum"><div class="container">
     <div class="section-heading"><div class="eyebrow">Warum eine Website?</div><h2>Wer dich sucht, <span class="gold">sucht zuerst online.</span></h2><p>Viele Kundinnen und Kunden schauen zuerst im Internet, bevor sie anrufen oder vorbeikommen. Ohne Website oder mit einer veralteten Seite verlierst du diesen ersten Eindruck.</p></div>
@@ -71,24 +70,13 @@
   </div></section>
   <section id="ablauf"><div class="container"><div class="section-heading"><div class="eyebrow">So funktioniert's</div><h2>In drei Schritten <span class="gold">online.</span></h2></div><div class="steps"><article class="step"><div class="step-number">SCHRITT 01</div><h3>Du erzählst von deinem Betrieb</h3><p>Per E-Mail klären wir, was auf die Website soll. Du schickst Texte, Logo und Fotos, so wie du sie hast.</p></article><article class="step"><div class="step-number">SCHRITT 02</div><h3>Wir bauen den Entwurf</h3><p>Du bekommst einen Link zum Entwurf und sagst uns, was du ändern möchtest.</p></article><article class="step"><div class="step-number">SCHRITT 03</div><h3>Deine Website geht online</h3><p>Nach deiner Freigabe schalten wir die Website auf und zeigen dir, wie alles funktioniert.</p></article></div></div></section>
   <section id="kontakt"><div class="container"><div class="contact-box"><div class="eyebrow">Lass uns starten</div><h2>Bereit für deine neue <span class="gold">Website?</span></h2><p>Erzähl kurz von deinem Betrieb oder Verein und ob du schon eine Website hast. Wir melden uns mit einem Vorschlag.</p>
-    <form id="contactForm"><input type="text" id="name" name="name" placeholder="Dein Name oder Betrieb" autocomplete="organization" required><input type="email" id="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" required><select id="package" name="package" required><option value="">Welches Angebot interessiert dich?</option><option value="Website Start – CHF 210">Website Start – CHF 210</option><option value="Website Komplett – CHF 390">Website Komplett – CHF 390</option><option value="Wartung – CHF 15 / Monat">Wartung – CHF 15 / Monat</option><option value="Bestehende Website erneuern">Bestehende Website erneuern</option><option value="Individuelle Anfrage">Individuelle Anfrage</option></select><textarea id="message" name="message" placeholder="Erzähl uns kurz von deinem Betrieb und was du dir wünschst." required></textarea><button type="submit" class="button button-primary">Anfrage per E-Mail vorbereiten</button><p class="form-note">Das Formular öffnet dein E-Mail-Programm mit einer vorbereiteten Nachricht. Es überträgt keine Daten direkt an einen Server.</p></form>
+    <form id="contactForm" action="https://formsubmit.co/frameforge.bussines@gmail.com" method="POST"><input type="hidden" name="_subject" value="Neue Anfrage über die FrameForge-Website"><input type="hidden" name="_next" value="https://frameforgebussines-web.github.io/frameforge-website/danke.html"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><input type="text" id="name" name="name" placeholder="Dein Name oder Betrieb" autocomplete="organization" required><input type="email" id="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" required><select id="package" name="package" required><option value="">Welches Angebot interessiert dich?</option><option value="Website Start – CHF 210">Website Start – CHF 210</option><option value="Website Komplett – CHF 390">Website Komplett – CHF 390</option><option value="Wartung – CHF 15 / Monat">Wartung – CHF 15 / Monat</option><option value="Bestehende Website erneuern">Bestehende Website erneuern</option><option value="Individuelle Anfrage">Individuelle Anfrage</option></select><textarea id="message" name="message" placeholder="Erzähl uns kurz von deinem Betrieb und was du dir wünschst." required></textarea><button type="submit" class="button button-primary">Anfrage senden</button><p class="form-note">Lieber direkt per E-Mail? Schreib an <a href="mailto:frameforge.bussines@gmail.com" style="color:var(--gold)">frameforge.bussines@gmail.com</a>. Wir antworten in der Regel innerhalb von 24 Stunden.</p></form>
   </div></div></section>
 </main>
 <footer><div class="container footer-content"><a href="#start" class="logo">FRAME<span>FORGE</span></a><p>Websites für kleine Betriebe &amp; Vereine · Schweiz</p><a href="mailto:frameforge.bussines@gmail.com">Kontakt per E-Mail</a><p>© <span id="year"></span> FrameForge</p></div></footer>
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
   document.querySelectorAll("[data-package]").forEach(button => button.addEventListener("click", () => {document.getElementById("package").value = button.dataset.package;}));
-  document.getElementById("contactForm").addEventListener("submit", function(event) {
-    event.preventDefault();
-    const businessEmail = "frameforge.bussines@gmail.com";
-    const name = document.getElementById("name").value.trim();
-    const customerEmail = document.getElementById("email").value.trim();
-    const selectedPackage = document.getElementById("package").value;
-    const message = document.getElementById("message").value.trim();
-    const subject = encodeURIComponent("FrameForge Website-Anfrage: " + selectedPackage);
-    const body = encodeURIComponent("Neue Anfrage über die FrameForge-Website\n\n" + "Name / Unternehmen: " + name + "\n" + "E-Mail: " + customerEmail + "\n" + "Angebot: " + selectedPackage + "\n\nNachricht:\n" + message);
-    window.location.href = "mailto:" + businessEmail + "?subject=" + subject + "&body=" + body;
-  });
 </script>
 </body>
 </html>
