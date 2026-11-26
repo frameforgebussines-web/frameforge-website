@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="FrameForge erstellt moderne, KI-gestützte Reels für Restaurants und lokale Unternehmen in der Schweiz. Einzelne Reels ab CHF 30.">
-  <title>FrameForge | KI-gestützte Reels für Unternehmen</title>
+  <meta name="description" content="FrameForge erstellt moderne, einfache Websites für kleine Betriebe und Vereine in der Region Zürich. Ab CHF 190.">
+  <title>FrameForge | Websites für kleine Betriebe &amp; Vereine</title>
   <style>
     :root{--bg:#090909;--panel:#121212;--gold:#d4af62;--gold-light:#f1d99a;--white:#f5f3ee;--muted:#a6a39c;--border:rgba(212,175,98,.23)}
     *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
@@ -27,57 +27,54 @@
     .contact-box{border:1px solid var(--border);border-radius:8px;padding:42px;background:radial-gradient(ellipse at 90% 10%,rgba(212,175,98,.10),transparent 55%),var(--panel)}.contact-box h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:16px}.contact-box>p{color:var(--muted);max-width:600px;margin-bottom:28px}form{display:grid;gap:15px;max-width:650px}input,select,textarea{width:100%;padding:14px;border:1px solid #343434;border-radius:4px;background:#0a0a0a;color:var(--white);font:inherit}input:focus,select:focus,textarea:focus{outline:1px solid var(--gold);border-color:var(--gold)}textarea{min-height:120px;resize:vertical}.form-note{color:var(--muted);font-size:.8rem}
     footer{border-top:1px solid var(--border);padding:30px 0;color:var(--muted);font-size:.85rem}.footer-content{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}footer a:hover{color:var(--gold)}
     @media(max-width:760px){.nav-links{gap:12px;font-size:.8rem}.nav-links .nav-optional{display:none}.nav-cta{padding:8px 10px}.hero{padding:72px 0 52px}.services-grid,.portfolio-grid,.steps,.pricing-grid,.stats-grid{grid-template-columns:1fr}section{padding:65px 0}.price-card,.contact-box{padding:25px}h1{letter-spacing:-1px}.demo-wrap{margin-top:38px}}
-  </style>
+      .preview{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;margin-top:52px;padding:28px;border:1px solid var(--border);border-radius:10px;background:var(--panel)}.preview-shot{aspect-ratio:16/10;border-radius:8px;background:linear-gradient(160deg,#f7f2ea 0 22%,#b98352 22% 60%,#f7f2ea 60%);border:1px solid var(--border);position:relative;overflow:hidden}.preview-shot::before{content:'';position:absolute;top:0;left:0;right:0;height:9%;background:#2f2a24}.preview h3{font-size:1.4rem;margin-bottom:10px}.preview p{color:var(--muted);margin-bottom:20px}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    @media(max-width:760px){.preview,.why-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header><nav class="container">
   <a href="#start" class="logo" aria-label="FrameForge Startseite">FRAME<span>FORGE</span></a>
-  <div class="nav-links"><a href="#leistungen">Leistungen</a><a href="#preise">Preise</a><a href="#portfolio" class="nav-optional">Portfolio</a><a href="#kontakt" class="nav-cta">Kontakt</a></div>
+  <div class="nav-links"><a href="#leistungen">Leistungen</a><a href="#preise">Preise</a><a href="#beispiel" class="nav-optional">Beispiel</a><a href="#kontakt" class="nav-cta">Kontakt</a></div>
 </nav></header>
 <main>
   <section class="hero" id="start"><div class="container">
     <div class="hero-content">
-      <div class="eyebrow">KI-gestützter Content · Schweiz</div>
-      <h1>Dein Unternehmen.<br><span>Stark in Szene.</span></h1>
-      <p>Moderne Reels für Restaurants und lokale Unternehmen. Wir kombinieren KI-gestützte Videoproduktion, kreative Ideen und professionellen Schnitt, damit deine Marke online einen überzeugenden Eindruck hinterlässt.</p>
-      <div class="hero-buttons"><a href="#preise" class="button button-primary">Angebote entdecken</a><a href="#kontakt" class="button button-secondary">Projekt anfragen</a></div>
-      <div class="hero-note">Kreativer Content. Klarer Stil. Faire Einstiegspreise.</div>
+      <div class="eyebrow">Webdesign · Region Zürich</div>
+      <h1>Deine Firma.<br><span>Endlich gut online.</span></h1>
+      <p>Moderne, einfache Websites für kleine Betriebe, Handwerker und Vereine. Schön auf dem Handy, schnell online und zu einem fairen Preis.</p>
+      <div class="hero-buttons"><a href="#preise" class="button button-primary">Preise ansehen</a><a href="beispiel/" class="button button-secondary">Beispiel-Website ansehen</a></div>
+      <div class="hero-note">Persönlich. Unkompliziert. Ohne Fachchinesisch.</div>
     </div>
-    <div class="demo-wrap">
-      <h2 class="demo-title">So könnte ein Video von deinem Geschäft aussehen.</h2>
-      <div class="demo-frame"><video controls playsinline preload="metadata"><source src="restaurant-demo.mp4" type="video/mp4">Dein Browser unterstützt dieses Video nicht.</video></div>
-      <p class="demo-caption">KI-Demovideo – Konzeptbeispiel</p>
+    <div class="preview" id="beispiel">
+      <a href="beispiel/" class="preview-shot" aria-label="Beispiel-Website öffnen"></a>
+      <div><div class="eyebrow" style="margin-bottom:10px">Beispiel</div><h3>So könnte deine Website aussehen.</h3><p>Eine Beispiel-Website für einen erfundenen Handwerksbetrieb: Leistungen, Über uns, Projekte, Öffnungszeiten und Kontakt. Übersichtlich und für Handys optimiert.</p><a href="beispiel/" class="button button-primary">Beispiel öffnen</a></div>
     </div>
   </div></section>
-  <section class="stats" id="warum-social"><div class="container">
-    <div class="section-heading"><div class="eyebrow">Warum Social Media?</div><h2>Dein nächster Gast ist <span class="gold">online unterwegs.</span></h2><p>Eine Toast-Umfrage zeigt, wie Gäste Social Media bei der Restaurantwahl nutzen.</p></div>
-    <div class="stats-grid">
-      <article class="stat-card"><div class="stat-number">84 %</div><p>möchten auf Restaurant-Social-Media-Seiten Fotos von Speisen und Getränken sehen.</p></article>
-      <article class="stat-card"><div class="stat-number">62 %</div><p>schauen sich manchmal die Social-Media-Seite eines Restaurants an, bevor sie dort essen gehen.</p></article>
-      <article class="stat-card"><div class="stat-number">42 %</div><p>bevorzugen Social Media gegenüber Suchmaschinen, um neue Restaurants zu entdecken.</p></article>
+  <section class="stats" id="warum"><div class="container">
+    <div class="section-heading"><div class="eyebrow">Warum eine Website?</div><h2>Wer dich sucht, <span class="gold">sucht zuerst online.</span></h2><p>Viele Kundinnen und Kunden schauen zuerst im Internet, bevor sie anrufen oder vorbeikommen. Ohne Website oder mit einer veralteten Seite verlierst du diesen ersten Eindruck.</p></div>
+    <div class="why-grid">
+      <article class="stat-card"><h3 style="margin-bottom:10px">Gefunden werden</h3><p>Deine Angebote, Preise und Öffnungszeiten auf einen Blick, auch wenn du gerade keine Zeit fürs Telefon hast.</p></article>
+      <article class="stat-card"><h3 style="margin-bottom:10px">Vertrauen schaffen</h3><p>Eine gepflegte Website zeigt: Hier arbeitet jemand professionell und zuverlässig.</p></article>
+      <article class="stat-card"><h3 style="margin-bottom:10px">Weniger Aufwand</h3><p>Häufige Fragen beantwortet die Website. Anfragen kommen direkt per E-Mail zu dir.</p></article>
     </div>
-    <p class="stats-source">Quelle: Toast, «How Are Diners Using Social Media?» (4. November 2024), Umfrage unter 850 Social-Media-Nutzern in den USA ab 16 Jahren. Die Ergebnisse sind nicht repräsentativ für die Schweiz und garantieren keinen Geschäftserfolg. <a href="https://pos.toasttab.com/blog/on-the-line/restaurant-social-media" target="_blank" rel="noopener noreferrer">Studie ansehen</a>.</p>
   </div></section>
   <section id="leistungen"><div class="container">
-    <div class="section-heading"><div class="eyebrow">Was wir machen</div><h2>Content, der zu deiner <span class="gold">Marke</span> passt.</h2><p>Ob Restaurant, Coiffeur, Fitnessstudio oder lokales Geschäft: Wir entwickeln Videoinhalte passend zu deinem Unternehmen, deinen Angeboten und deinem visuellen Stil.</p></div>
-    <div class="services-grid"><article class="service-card"><div class="service-number">01 / REELS</div><h3>Kurze Werbevideos</h3><p>Vertikale Videos für Instagram Reels und andere geeignete Social-Media-Plattformen. Mit kreativem Schnitt, passenden Texten und Musik.</p></article><article class="service-card"><div class="service-number">02 / KI + REAL</div><h3>Dein Unternehmen im Fokus</h3><p>Auf Wunsch kombinieren wir freigegebene Originalbilder und echte Produktfotos mit passenden KI-generierten Szenen.</p></article><article class="service-card"><div class="service-number">03 / SOCIAL</div><h3>Ein einheitlicher Auftritt</h3><p>Zusammenhängender visueller Stil, klare Botschaften und Content-Ideen, die zu deinem Unternehmen passen.</p></article></div>
+    <div class="section-heading"><div class="eyebrow">Was wir machen</div><h2>Websites, die zu deinem <span class="gold">Betrieb</span> passen.</h2><p>Ob Schreinerei, Coiffeur, Musikschule, Sportverein oder kleiner Laden: Du lieferst die Infos und Fotos, wir machen daraus eine klare, moderne Website.</p></div>
+    <div class="services-grid"><article class="service-card"><div class="service-number">01 / NEU</div><h3>Neue Website</h3><p>Du hast noch keine Website? Wir bauen dir eine übersichtliche Seite mit allem, was deine Kundschaft wissen muss.</p></article><article class="service-card"><div class="service-number">02 / MODERN</div><h3>Alte Website erneuern</h3><p>Deine Seite ist veraltet oder auf dem Handy kaum lesbar? Wir bringen sie in ein modernes Design.</p></article><article class="service-card"><div class="service-number">03 / MOBIL</div><h3>Für jedes Gerät</h3><p>Jede Website ist für Handy, Tablet und Computer optimiert, weil heute die meisten Leute mit dem Handy suchen.</p></article></div>
   </div></section>
   <section class="pricing" id="preise"><div class="container">
-    <div class="section-heading"><div class="eyebrow">Transparente Einstiegspreise</div><h2>Einfach starten. <span class="gold">Besser auftreten.</span></h2><p>Wähle das Angebot, das zu deinem aktuellen Bedarf passt. Umfang und Liefertermin werden vor dem Auftrag gemeinsam vereinbart.</p></div>
-    <div class="pricing-grid"><article class="price-card"><div class="price-label">Einzelauftrag</div><h3>Single Reel</h3><div class="price">CHF 30</div><p class="price-description">Ein einzelnes, KI-gestütztes Kurzvideo.</p><ul class="features"><li>Ein kurzes vertikales Reel</li><li>Kreativer Schnitt und Text</li><li>Passender visueller Stil</li><li>Material nach Absprache</li><li>Eine kleine Korrekturrunde</li></ul><a href="#kontakt" class="button button-secondary" data-package="Single Reel – CHF 30">Reel anfragen</a></article>
-    <article class="price-card featured"><div class="price-label">Komplettpaket</div><h3>Instagram Start</h3><div class="price">CHF 500</div><p class="price-description">Zehn Reels für einen einheitlichen Start.</p><ul class="features"><li>Zehn KI-gestützte Reels</li><li>Einheitlicher visueller Stil</li><li>Texte passend zum Unternehmen</li><li>Freigegebene Originalbilder möglich</li><li>Abgestimmte Korrekturen</li><li>Vorschläge zur Veröffentlichungsreihenfolge</li></ul><a href="#kontakt" class="button button-primary" data-package="Instagram Start – CHF 500">Startpaket anfragen</a></article></div>
-    <p class="pricing-note">Alle Preise in CHF. Der genaue Umfang, die benötigten Materialien, Korrekturen und Liefertermine werden vor Auftragserteilung vereinbart. Eine Instagram-Kontoerstellung, laufende Betreuung und Werbeanzeigen sind nicht automatisch enthalten.</p>
+    <div class="section-heading"><div class="eyebrow">Transparente Preise</div><h2>Fair starten. <span class="gold">Professionell auftreten.</span></h2><p>Einmaliger Preis, keine versteckten Kosten. Den genauen Umfang besprechen wir vor dem Auftrag gemeinsam.</p></div>
+    <div class="pricing-grid"><article class="price-card"><div class="price-label">Einstieg</div><h3>Website Start</h3><div class="price">CHF 190</div><p class="price-description">Eine übersichtliche Seite mit allem Wichtigen.</p><ul class="features"><li>Eine Seite mit mehreren Bereichen</li><li>Leistungen, Über uns, Kontakt</li><li>Öffnungszeiten und Anfahrt</li><li>Für Handy optimiert</li><li>Eine Korrekturrunde</li></ul><a href="#kontakt" class="button button-secondary" data-package="Website Start – CHF 190">Start anfragen</a></article>
+    <article class="price-card featured"><div class="price-label">Beliebt</div><h3>Website Komplett</h3><div class="price">CHF 390</div><p class="price-description">Mehr Platz für Angebote, Projekte und Bilder.</p><ul class="features"><li>Bis zu vier Unterseiten</li><li>Projekt- oder Bildergalerie</li><li>Hilfe bei den Texten</li><li>Kontaktformular per E-Mail</li><li>Für Handy optimiert</li><li>Zwei Korrekturrunden</li></ul><a href="#kontakt" class="button button-primary" data-package="Website Komplett – CHF 390">Komplett anfragen</a></article></div>
+    <p class="pricing-note">Alle Preise in CHF, einmalig. Eine eigene Internetadresse (z. B. deinbetrieb.ch, meist ca. CHF 10–20 pro Jahr) ist nicht inbegriffen; wir helfen gerne bei der Einrichtung. Spätere Änderungen nach Absprache.</p>
   </div></section>
-  <section id="portfolio"><div class="container"><div class="section-heading"><div class="eyebrow">Kreative Möglichkeiten</div><h2>Ideen werden zu <span class="gold">Content.</span></h2><p>Unterschiedliche Branchen brauchen unterschiedliche visuelle Konzepte. Hier entstehen die ersten FrameForge-Demoprojekte.</p></div>
-    <div class="portfolio-grid"><article class="portfolio-card"><div class="portfolio-tag">Konzeptbereich</div><h3>Restaurant &amp; Food</h3><p>Appetitliche Nahaufnahmen, warme Lichtstimmung und kreative Präsentation von Gerichten.</p></article><article class="portfolio-card"><div class="portfolio-tag">Konzeptbereich</div><h3>Fitness &amp; Sport</h3><p>Dynamische Schnitte, starke Bildsprache und motivierende Inhalte.</p></article><article class="portfolio-card"><div class="portfolio-tag">Konzeptbereich</div><h3>Lokale Unternehmen</h3><p>Produkte, Dienstleistungen und Angebote visuell ansprechend in Szene setzen.</p></article></div>
-    <p class="portfolio-notice">Diese Bereiche zeigen mögliche kreative Richtungen. Sie sind keine Behauptung über bereits abgeschlossene Kundenaufträge. Echte Demo-Videos werden hier ergänzt, sobald sie erstellt wurden.</p>
-  </div></section>
-  <section id="ablauf"><div class="container"><div class="section-heading"><div class="eyebrow">So funktioniert's</div><h2>In drei Schritten zum <span class="gold">Reel.</span></h2></div><div class="steps"><article class="step"><div class="step-number">SCHRITT 01</div><h3>Du erzählst uns deine Idee</h3><p>Wir klären deine Ziele, die gewünschte Bildsprache, dein Angebot und das benötigte Material.</p></article><article class="step"><div class="step-number">SCHRITT 02</div><h3>Wir erstellen den Content</h3><p>Mit KI-gestützten Werkzeugen, freigegebenem Material und kreativem Schnitt entsteht dein Video.</p></article><article class="step"><div class="step-number">SCHRITT 03</div><h3>Du erhältst dein Reel</h3><p>Nach der vereinbarten Prüfung und Korrektur erhältst du die fertige Videodatei.</p></article></div></div></section>
-  <section id="kontakt"><div class="container"><div class="contact-box"><div class="eyebrow">Lass uns starten</div><h2>Bereit für dein nächstes <span class="gold">Reel?</span></h2><p>Beschreibe kurz dein Unternehmen und deine Idee. Wir können gemeinsam besprechen, welches Format am besten zu deinem Angebot passt.</p>
-    <form id="contactForm"><input type="text" id="name" name="name" placeholder="Dein Name oder Unternehmen" autocomplete="organization" required><input type="email" id="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" required><select id="package" name="package" required><option value="">Welches Angebot interessiert dich?</option><option value="Single Reel – CHF 30">Einzelnes Reel – CHF 30</option><option value="Instagram Start – CHF 500">Instagram Start – CHF 500</option><option value="Individuelle Anfrage">Individuelle Anfrage</option></select><textarea id="message" name="message" placeholder="Erzähl uns kurz von deinem Unternehmen und deiner Idee." required></textarea><button type="submit" class="button button-primary">Anfrage per E-Mail vorbereiten</button><p class="form-note">Das Formular öffnet dein E-Mail-Programm mit einer vorbereiteten Nachricht. Es überträgt keine Daten direkt an einen Server.</p></form>
+  <section id="ablauf"><div class="container"><div class="section-heading"><div class="eyebrow">So funktioniert's</div><h2>In drei Schritten <span class="gold">online.</span></h2></div><div class="steps"><article class="step"><div class="step-number">SCHRITT 01</div><h3>Du erzählst von deinem Betrieb</h3><p>Per E-Mail klären wir, was auf die Website soll. Du schickst Texte, Logo und Fotos, so wie du sie hast.</p></article><article class="step"><div class="step-number">SCHRITT 02</div><h3>Wir bauen den Entwurf</h3><p>Du bekommst einen Link zum Entwurf und sagst uns, was du ändern möchtest.</p></article><article class="step"><div class="step-number">SCHRITT 03</div><h3>Deine Website geht online</h3><p>Nach deiner Freigabe schalten wir die Website auf und zeigen dir, wie alles funktioniert.</p></article></div></div></section>
+  <section id="kontakt"><div class="container"><div class="contact-box"><div class="eyebrow">Lass uns starten</div><h2>Bereit für deine neue <span class="gold">Website?</span></h2><p>Erzähl kurz von deinem Betrieb oder Verein und ob du schon eine Website hast. Wir melden uns mit einem Vorschlag.</p>
+    <form id="contactForm"><input type="text" id="name" name="name" placeholder="Dein Name oder Betrieb" autocomplete="organization" required><input type="email" id="email" name="email" placeholder="Deine E-Mail-Adresse" autocomplete="email" required><select id="package" name="package" required><option value="">Welches Angebot interessiert dich?</option><option value="Website Start – CHF 190">Website Start – CHF 190</option><option value="Website Komplett – CHF 390">Website Komplett – CHF 390</option><option value="Bestehende Website erneuern">Bestehende Website erneuern</option><option value="Individuelle Anfrage">Individuelle Anfrage</option></select><textarea id="message" name="message" placeholder="Erzähl uns kurz von deinem Betrieb und was du dir wünschst." required></textarea><button type="submit" class="button button-primary">Anfrage per E-Mail vorbereiten</button><p class="form-note">Das Formular öffnet dein E-Mail-Programm mit einer vorbereiteten Nachricht. Es überträgt keine Daten direkt an einen Server.</p></form>
   </div></div></section>
 </main>
-<footer><div class="container footer-content"><a href="#start" class="logo">FRAME<span>FORGE</span></a><p>KI-gestützter Social-Media-Content · Schweiz</p><a href="mailto:frameforge.bussines@gmail.com">Kontakt per E-Mail</a><p>© <span id="year"></span> FrameForge</p></div></footer>
+<footer><div class="container footer-content"><a href="#start" class="logo">FRAME<span>FORGE</span></a><p>Websites für kleine Betriebe &amp; Vereine · Schweiz</p><a href="mailto:frameforge.bussines@gmail.com">Kontakt per E-Mail</a><p>© <span id="year"></span> FrameForge</p></div></footer>
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
   document.querySelectorAll("[data-package]").forEach(button => button.addEventListener("click", () => {document.getElementById("package").value = button.dataset.package;}));
@@ -88,7 +85,7 @@
     const customerEmail = document.getElementById("email").value.trim();
     const selectedPackage = document.getElementById("package").value;
     const message = document.getElementById("message").value.trim();
-    const subject = encodeURIComponent("FrameForge Anfrage: " + selectedPackage);
+    const subject = encodeURIComponent("FrameForge Website-Anfrage: " + selectedPackage);
     const body = encodeURIComponent("Neue Anfrage über die FrameForge-Website\n\n" + "Name / Unternehmen: " + name + "\n" + "E-Mail: " + customerEmail + "\n" + "Angebot: " + selectedPackage + "\n\nNachricht:\n" + message);
     window.location.href = "mailto:" + businessEmail + "?subject=" + subject + "&body=" + body;
   });

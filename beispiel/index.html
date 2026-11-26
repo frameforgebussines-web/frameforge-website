@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2f2a24">
+  <meta name="description" content="Beispiel-Website von FrameForge für einen erfundenen Handwerksbetrieb.">
+  <title>Schreinerei Lindenholz – Beispiel-Website von FrameForge</title>
+  <style>
+    :root{--cream:#f7f2ea;--paper:#fffdf9;--wood:#8a5a32;--wood-dark:#5e3b1f;--ink:#2f2a24;--muted:#6f665b;--line:#e4d9c9;--green:#4f6b4a}
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+    body{font-family:Georgia,"Times New Roman",serif;background:var(--cream);color:var(--ink);line-height:1.65}
+    a{color:inherit}
+    .demo-bar{background:#111;color:#f1d99a;font-family:Arial,Helvetica,sans-serif;font-size:.82rem;text-align:center;padding:9px 16px}
+    .demo-bar a{color:#fff;text-decoration:underline}
+    .wrap{width:min(1080px,90%);margin:auto}
+    header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:16px}
+    .brand{font-size:1.35rem;font-weight:700;text-decoration:none;letter-spacing:.5px}
+    .brand small{display:block;font-family:Arial,Helvetica,sans-serif;font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--wood)}
+    .links{display:flex;gap:24px;font-family:Arial,Helvetica,sans-serif;font-size:.9rem}
+    .links a{text-decoration:none;color:var(--muted)}.links a:hover{color:var(--wood)}
+    .call{background:var(--wood);color:#fff!important;padding:9px 16px;border-radius:999px}
+    .hero{padding:90px 0 80px;background:linear-gradient(120deg,rgba(138,90,50,.10),transparent 60%),var(--cream)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+    .kicker{font-family:Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:.75rem;color:var(--wood);font-weight:700;margin-bottom:18px}
+    h1{font-size:clamp(2.4rem,5.5vw,4rem);line-height:1.08;margin-bottom:22px}
+    .hero p{color:var(--muted);font-size:1.1rem;max-width:520px;margin-bottom:30px}
+    .btns{display:flex;flex-wrap:wrap;gap:12px;font-family:Arial,Helvetica,sans-serif}
+    .btn{display:inline-block;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.95rem}
+    .btn-main{background:var(--wood);color:#fff}.btn-main:hover{background:var(--wood-dark)}
+    .btn-line{border:1.5px solid var(--wood);color:var(--wood)}
+    .hero-art{aspect-ratio:4/5;border-radius:18px;background:
+      repeating-linear-gradient(95deg,rgba(255,255,255,.05) 0 6px,rgba(0,0,0,.04) 6px 13px),
+      linear-gradient(160deg,#b98352,#7a4b28 70%,#5e3b1f);box-shadow:0 24px 60px rgba(94,59,31,.25);display:flex;align-items:flex-end;padding:26px}
+    .hero-art span{background:rgba(255,253,249,.92);padding:14px 18px;border-radius:10px;font-size:.95rem}
+    section{padding:80px 0}
+    .head{max-width:620px;margin-bottom:40px}.head h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin-bottom:12px}.head p{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:28px}
+    .card .ico{width:44px;height:44px;border-radius:12px;background:rgba(138,90,50,.12);display:grid;place-items:center;font-size:1.3rem;margin-bottom:16px}
+    .card h3{font-size:1.2rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.97rem}
+    .about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .about-art{aspect-ratio:1/1;border-radius:18px;background:radial-gradient(circle at 30% 30%,#d8b88f,#a7713f 60%,#6d4424)}
+    .facts{display:flex;gap:30px;margin-top:26px;font-family:Arial,Helvetica,sans-serif}
+    .facts div strong{display:block;font-size:1.6rem;color:var(--wood);font-family:Georgia,serif}.facts div{font-size:.85rem;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .project{border-radius:14px;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+    .project .img{aspect-ratio:4/3}
+    .p1 .img{background:linear-gradient(135deg,#c89a6a,#8a5a32)}.p2 .img{background:linear-gradient(135deg,#a9b59a,#4f6b4a)}.p3 .img{background:linear-gradient(135deg,#d9c3a5,#a07850)}
+    .project div:last-child{padding:18px}.project h3{font-size:1.05rem}.project p{font-size:.9rem;color:var(--muted)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px}
+    .box h3{margin-bottom:12px}.box p,.box li{color:var(--muted)}.box ul{list-style:none}.box li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-family:Arial,Helvetica,sans-serif;font-size:.92rem}
+    .map{margin-top:18px;height:150px;border-radius:10px;background:repeating-linear-gradient(0deg,#e9e1d3 0 1px,transparent 1px 28px),repeating-linear-gradient(90deg,#e9e1d3 0 1px,transparent 1px 28px),#f3ece0;display:grid;place-items:center;font-family:Arial,Helvetica,sans-serif;font-size:.8rem;color:var(--muted)}
+    footer{background:var(--ink);color:#d9cfc2;padding:32px 0;font-family:Arial,Helvetica,sans-serif;font-size:.85rem}
+    .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    footer a{color:#f1d99a}
+    @media(max-width:780px){.links a:not(.call){display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.cards,.projects{grid-template-columns:1fr}.hero{padding:60px 0}.hero-art{aspect-ratio:16/10}section{padding:60px 0}}
+  </style>
+</head>
+<body>
+  <div class="demo-bar">Beispiel-Website von FrameForge · «Schreinerei Lindenholz» ist ein erfundener Betrieb, alle Angaben sind Platzhalter. <a href="../">Zurück zu FrameForge</a></div>
+
+  <header><nav class="wrap">
+    <a href="#top" class="brand">Schreinerei Lindenholz<small>Holz · Handwerk · seit Generationen</small></a>
+    <div class="links"><a href="#leistungen">Leistungen</a><a href="#ueber-uns">Über uns</a><a href="#projekte">Projekte</a><a href="#kontakt" class="call">Kontakt</a></div>
+  </nav></header>
+
+  <main id="top">
+    <section class="hero"><div class="wrap hero-grid">
+      <div>
+        <div class="kicker">Schreinerei · Musterort</div>
+        <h1>Möbel und Innenausbau, die zu Ihnen passen.</h1>
+        <p>Von der Einbauküche bis zum Massivholztisch: Wir planen, fertigen und montieren alles aus einer Hand, in unserer eigenen Werkstatt.</p>
+        <div class="btns"><a href="#kontakt" class="btn btn-main">Offerte anfragen</a><a href="#projekte" class="btn btn-line">Projekte ansehen</a></div>
+      </div>
+      <div class="hero-art"><span>Platzhalter für ein Foto aus der Werkstatt</span></div>
+    </div></section>
+
+    <section id="leistungen"><div class="wrap">
+      <div class="head"><div class="kicker">Leistungen</div><h2>Was wir für Sie machen</h2><p>Hier stehen später die echten Angebote des Betriebs, kurz und verständlich.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">🪵</div><h3>Möbel nach Mass</h3><p>Tische, Regale und Schränke, genau auf Ihren Raum abgestimmt.</p></article>
+        <article class="card"><div class="ico">🍳</div><h3>Küchen &amp; Innenausbau</h3><p>Planung und Montage von Küchen, Einbauschränken und Wandverkleidungen.</p></article>
+        <article class="card"><div class="ico">🔧</div><h3>Reparaturen</h3><p>Türen, Fenster, Böden: Wir reparieren, was noch zu retten ist.</p></article>
+      </div>
+    </div></section>
+
+    <section class="about" id="ueber-uns"><div class="wrap about-grid">
+      <div class="about-art" role="img" aria-label="Platzhalter für ein Teamfoto"></div>
+      <div>
+        <div class="kicker">Über uns</div>
+        <h2 style="font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin-bottom:14px">Ein kleines Team mit viel Liebe zum Detail.</h2>
+        <p style="color:var(--muted)">In diesem Bereich erzählt der Betrieb seine Geschichte: Wer steht hinter der Firma, was ist ihm wichtig, was unterscheidet ihn von anderen? Kunden wollen wissen, mit wem sie es zu tun haben.</p>
+        <div class="facts"><div><strong>00</strong>Jahre Erfahrung</div><div><strong>00</strong>Mitarbeitende</div><div><strong>1</strong>eigene Werkstatt</div></div>
+      </div>
+    </div></section>
+
+    <section id="projekte"><div class="wrap">
+      <div class="head"><div class="kicker">Projekte</div><h2>Ausgewählte Arbeiten</h2><p>Hier zeigt der Betrieb echte Fotos seiner Arbeiten. Die Farbflächen sind Platzhalter.</p></div>
+      <div class="projects">
+        <article class="project p1"><div class="img"></div><div><h3>Massivholz-Esstisch</h3><p>Platzhalter für ein Projektfoto</p></div></article>
+        <article class="project p2"><div class="img"></div><div><h3>Einbauküche</h3><p>Platzhalter für ein Projektfoto</p></div></article>
+        <article class="project p3"><div class="img"></div><div><h3>Garderobe nach Mass</h3><p>Platzhalter für ein Projektfoto</p></div></article>
+      </div>
+    </div></section>
+
+    <section id="kontakt" style="padding-top:20px"><div class="wrap">
+      <div class="head"><div class="kicker">Kontakt</div><h2>Wir freuen uns auf Ihre Anfrage</h2></div>
+      <div class="contact-grid">
+        <div class="box">
+          <h3>So erreichen Sie uns</h3>
+          <p>Schreinerei Lindenholz (Beispiel)<br>Musterstrasse 1<br>8000 Musterort</p>
+          <p style="margin-top:12px">Telefon: 000 000 00 00<br>E-Mail: info@beispiel.ch</p>
+          <div class="map">Platzhalter für eine Karte</div>
+        </div>
+        <div class="box">
+          <h3>Öffnungszeiten</h3>
+          <ul>
+            <li><span>Montag – Freitag</span><span>07:00 – 12:00, 13:00 – 17:00</span></li>
+            <li><span>Samstag</span><span>nach Vereinbarung</span></li>
+            <li><span>Sonntag</span><span>geschlossen</span></li>
+          </ul>
+          <div class="btns" style="margin-top:22px"><a href="#kontakt" class="btn btn-main">Offerte anfragen</a></div>
+        </div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap foot">
+    <span>© Schreinerei Lindenholz (erfundener Beispielbetrieb)</span>
+    <span>Website-Beispiel von <a href="../">FrameForge</a></span>
+  </div></footer>
+</body>
+</html>
