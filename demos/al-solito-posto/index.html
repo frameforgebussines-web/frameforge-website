@@ -2,66 +2,136 @@
 <html lang="de-CH"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#1d2b22">
-<title>Ristorante Al solito posto – Website-Entwurf von FrameForge</title>
-<style>*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
-.demo-bar{background:#111;color:#eee;font:13px/1.45 Arial,sans-serif;text-align:center;padding:9px 14px;position:relative;z-index:50}.demo-bar a{color:#e6c27a;text-decoration:underline}
-.gap{display:inline-block;background:#fff3c4;color:#6b5300;border:1px dashed #c9a400;border-radius:6px;padding:1px 8px;font:700 .82rem Arial,sans-serif}
-
+<title>Italienisches Restaurant – Ristorante Al solito posto, Uetikon am See</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
 body{background:#f8f2e7;color:#2a1c12;font-family:Georgia,'Times New Roman',serif}
-.top{position:absolute;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:24px 5%;color:#fff}
-.top .b{font-size:1.3rem;letter-spacing:1px}.top .b i{color:#e8c37a}
-.top a.call{border:1px solid rgba(255,255,255,.7);padding:9px 16px;font-size:.9rem}
+.demo-bar{background:#111;color:#eee;font:13px/1.45 Arial,sans-serif;text-align:center;padding:9px 14px}.demo-bar a{color:#e6c27a;text-decoration:underline}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 5%;color:#fff;z-index:20}
+.top.over{position:absolute;left:0;right:0}.top.solid{background:#1d2b22;position:sticky;top:0}
+.top .b{font-size:1.3rem;letter-spacing:1px;white-space:nowrap}.top .b i{color:#e8c37a}
+.top nav{display:flex;gap:26px;align-items:center;font-size:.95rem}
+.top nav a{opacity:.9}.top nav a:hover,.top nav a.on{color:#e8c37a;opacity:1}
+.top nav a.res{border:1px solid #e8c37a;color:#e8c37a;padding:9px 16px}
+.top nav a.res:hover{background:#e8c37a;color:#1d2b22}
 .hero{min-height:92vh;position:relative;display:flex;align-items:flex-end;color:#fff;background:#1d2b22 center/cover no-repeat}
-.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15) 40%,rgba(10,20,14,.85))}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.15) 40%,rgba(10,20,14,.88))}
 .hero .in{position:relative;padding:0 5% 9vh;max-width:900px}
-.hero small{letter-spacing:4px;text-transform:uppercase;color:#e8c37a;font-size:.78rem}
-.hero h1{font-size:clamp(3rem,9vw,7rem);font-weight:400;line-height:.95;margin:16px 0}
-.hero h1 i{color:#e8c37a}
-.hero p{font-size:1.15rem;max-width:520px;opacity:.9}
+small.k{letter-spacing:4px;text-transform:uppercase;color:#e8c37a;font-size:.78rem;font-family:Arial,sans-serif}
+.hero h1{font-size:clamp(3rem,9vw,7rem);font-weight:400;line-height:.95;margin:16px 0}.hero h1 i{color:#e8c37a}
+.hero p{font-size:1.15rem;max-width:540px;opacity:.92;margin-bottom:28px}
+.btn{display:inline-block;background:#9b2c1f;color:#fff;padding:14px 24px;margin:6px 8px 0 0;font-family:Arial,sans-serif;font-size:.95rem;font-weight:700;letter-spacing:.3px}
+.btn:hover{background:#b8382a}.btn.o{background:transparent;border:1px solid currentColor}.btn.o:hover{background:rgba(255,255,255,.1)}
+.btn.g{background:#e8c37a;color:#1d2b22}
 .dish{display:grid;grid-template-columns:1.4fr 1fr;min-height:620px}
 .dish .img{background:#ccc center/cover}
 .dish .txt{background:#1d2b22;color:#f8f2e7;padding:70px 8%;display:flex;flex-direction:column;justify-content:center}
-.dish .txt span{color:#e8c37a;letter-spacing:3px;text-transform:uppercase;font-size:.75rem}
 .dish .txt h2{font-size:clamp(2.2rem,4vw,3.4rem);font-weight:400;font-style:italic;margin:14px 0 18px;line-height:1.1}
-.dish .txt p{opacity:.85}
-.carta{padding:100px 5%;max-width:900px;margin:auto}
-.carta h2{text-align:center;font-weight:400;font-size:2.8rem;font-style:italic;margin-bottom:8px}
-.carta .sub{text-align:center;color:#7a6656;margin-bottom:50px}
-.row{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid #e3d5c0}
-.row b{font-size:1.25rem;font-weight:400}.row .dots{flex:1;border-bottom:2px dotted #c9b393;transform:translateY(-4px)}
-.row em{color:#9b2c1f;font-style:normal;font-size:.95rem}
-.row p{width:100%;color:#7a6656;font-size:.95rem}
-.rowwrap{display:flex;flex-wrap:wrap}
+.dish .txt p{opacity:.85;margin-bottom:22px}
+.sec{padding:100px 5%;max-width:1000px;margin:auto}
+.sec h2,.pagehead h1{text-align:center;font-weight:400;font-size:clamp(2.4rem,5vw,3.2rem);font-style:italic;margin-bottom:8px}
+.sec .sub,.pagehead p{text-align:center;color:#7a6656;margin-bottom:46px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards a{background:#fffaf1;border:1px solid #e3d5c0;padding:30px;transition:.2s}
+.cards a:hover{border-color:#9b2c1f;transform:translateY(-3px)}
+.cards b{display:block;font-size:1.35rem;font-weight:400;margin-bottom:6px}.cards span{color:#7a6656;font-size:.95rem}
+.cards em{display:block;margin-top:14px;color:#9b2c1f;font-style:normal;font-family:Arial,sans-serif;font-size:.85rem;font-weight:700}
 .quote{background:#9b2c1f;color:#fff;text-align:center;padding:80px 8%}
 .quote p{font-size:clamp(1.5rem,3vw,2.3rem);font-style:italic;max-width:860px;margin:auto}
 .quote small{display:block;margin-top:16px;opacity:.75;font-size:.85rem}
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:100px 5%;max-width:1150px;margin:auto}
+.story .ph{min-height:440px;background:#ccc center/cover}
+.story h2{font-weight:400;font-size:2.5rem;margin:12px 0 18px}.story p{color:#5e4b3d;margin-bottom:14px;line-height:1.7}
+.band{background:#1d2b22;color:#f8f2e7;padding:70px 5%;text-align:center}
+.band h2{font-weight:400;font-style:italic;font-size:2.4rem;margin:10px 0 12px}.band p{opacity:.85;max-width:620px;margin:0 auto 22px}
+.visit{display:grid;grid-template-columns:1fr 1fr}
 .visit .ph{background:#ccc center/cover;min-height:460px}
 .visit .info{padding:70px 8%}
 .visit h2{font-weight:400;font-size:2.4rem;margin-bottom:24px}
-.visit table{width:100%;border-collapse:collapse;margin-bottom:28px}
-.visit td{padding:10px 0;border-bottom:1px solid #e3d5c0}.visit td:last-child{text-align:right}
-.btn{display:inline-block;background:#9b2c1f;color:#fff;padding:14px 24px;margin:6px 8px 0 0}
-.btn.o{background:transparent;border:1px solid #9b2c1f;color:#9b2c1f}
-@media(max-width:820px){.dish,.visit{grid-template-columns:1fr}.dish .img{min-height:340px}.visit .ph{min-height:280px}.top a.call{display:none}}
+table.h{width:100%;border-collapse:collapse;margin-bottom:24px}table.h td{padding:11px 0;border-bottom:1px solid #e3d5c0}table.h td:last-child{text-align:right}
+.pagehead{background:#1d2b22;color:#f8f2e7;padding:80px 5% 70px;text-align:center}.pagehead p{color:#d9cdb8;margin:10px auto 0;max-width:600px}
+.tabs{position:sticky;top:76px;z-index:10;background:#f8f2e7;border-bottom:1px solid #e3d5c0;display:flex;gap:6px;overflow-x:auto;padding:12px 5%;justify-content:center;flex-wrap:wrap}
+.tabs a{padding:8px 14px;font-family:Arial,sans-serif;font-size:.88rem;border:1px solid #e3d5c0;background:#fffaf1;white-space:nowrap}
+.tabs a:hover{border-color:#9b2c1f;color:#9b2c1f}
+.menu{max-width:900px;margin:auto;padding:30px 5% 40px}
+.menu section{padding:60px 0 10px;scroll-margin-top:140px}
+.menu h2{font-weight:400;font-size:2.4rem;font-style:italic;text-align:center}
+.menu .sub{text-align:center;color:#7a6656;margin:4px 0 26px;font-size:.95rem}
+.row{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid #e3d5c0}
+.row b{font-size:1.18rem;font-weight:400}.row .dots{flex:1;border-bottom:2px dotted #c9b393;transform:translateY(-4px);min-width:20px}
+.row em{color:#9b2c1f;font-style:normal;font-family:Arial,sans-serif;font-weight:700;font-size:.95rem;white-space:nowrap}
+.row p{width:100%;color:#7a6656;font-size:.93rem}
+.special{background:#1d2b22;color:#f8f2e7;padding:40px 6%;margin-top:60px}
+.special h2{color:#f8f2e7}.special .sub{color:#d9cdb8}.special .row{border-color:#33473a}.special .row p{color:#bfb39f}.special .row em{color:#e8c37a}.special .dots{border-color:#5a6e60}
+.note{text-align:center;color:#7a6656;font-size:.88rem;padding:30px 5% 80px;font-family:Arial,sans-serif}
+.gal h3{text-align:center;font-weight:400;font-style:italic;font-size:2rem;margin:60px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:1150px;margin:auto;padding:0 5%}
+.grid img{width:100%;aspect-ratio:3/2;object-fit:cover;cursor:zoom-in;transition:.2s;background:#e3d5c0}.grid img:hover{opacity:.85}
+.lb{position:fixed;inset:0;background:rgba(10,15,12,.94);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out;padding:4%}
+.lb.on{display:flex}.lb img{max-height:90vh;max-width:100%;object-fit:contain}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1100px;margin:auto;padding:90px 5%}
+.ct .box{background:#fffaf1;border:1px solid #e3d5c0;padding:40px}
+.ct h2{font-weight:400;font-size:2rem;margin-bottom:18px}.ct p{color:#5e4b3d;margin-bottom:12px}
+.ct a.l{color:#9b2c1f;font-weight:700}
+footer{background:#16231b;color:#cfc3ad;padding:50px 5%;font-family:Arial,sans-serif;font-size:.9rem}
+footer .r{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;max-width:1150px;margin:auto}
+footer b{color:#e8c37a;font-family:Georgia,serif;font-weight:400;font-size:1.2rem;display:block;margin-bottom:8px}
+footer a{text-decoration:underline}
+.callbar{display:none}
+@media(max-width:820px){
+ .dish,.visit,.story,.ct{grid-template-columns:1fr}.dish .img{min-height:340px}.visit .ph,.story .ph{min-height:280px}
+ .cards,.grid{grid-template-columns:1fr 1fr}
+ .top{flex-direction:column;gap:12px;padding:16px 4%}.top nav{gap:14px;font-size:.88rem;flex-wrap:wrap;justify-content:center}
+ .top nav a.res{padding:7px 12px}.tabs{top:0;justify-content:flex-start;flex-wrap:nowrap}
+ .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;font-family:Arial,sans-serif;font-weight:700}
+ .callbar a{flex:1;text-align:center;padding:15px;background:#9b2c1f;color:#fff}.callbar a+a{background:#1d2b22;color:#e8c37a}
+ body{padding-bottom:52px}
+}
+@media(max-width:480px){.cards,.grid{grid-template-columns:1fr}}
 </style></head><body>
-<div class="demo-bar">Unverbindlicher Entwurf von <a href="https://frameforgebussines-web.github.io/frameforge-website/">FrameForge</a> für Ristorante Al solito posto – keine offizielle Website. Fotos stammen von Ihrer bestehenden Website.</div>
+<div class="demo-bar">Unverbindlicher Entwurf von <a href="https://frameforgebussines-web.github.io/frameforge-website/">FrameForge</a> für Ristorante Al solito posto – keine offizielle Website. Inhalte und Fotos stammen von Ihrer bestehenden Website.</div>
+<div style="position:relative">
+<header class="top over"><a class="b" href="">Al solito <i>posto</i></a>
+<nav><a href="" class=on>Home</a><a href="karte/">Speisekarte</a><a href="galerie/">Galerie</a><a href="kontakt/">Kontakt</a><a class="res" href="https://www.mylocalina.ch/widget/?id=1457ee04-e3f7-4cd0-942c-736e0ab21431" target="_blank" rel="noopener">Tisch reservieren</a></nav></header>
 
-<div style="position:relative"><div class="top"><div class="b">Al solito <i>posto</i></div><a class="call" href="tel:+41434665627">043 466 56 27</a></div>
 <header class="hero" style="background-image:url('https://static.wixstatic.com/media/2e37d1_132d0153c44a4948825e7be392fec845~mv2_d_2865_1697_s_2.jpg/v1/fill/w_1920,h_1140,al_c,q_85,enc_auto/2e37d1_132d0153c44a4948825e7be392fec845~mv2_d_2865_1697_s_2.jpg')"><div class="in">
-<small>Ristorante · Pizzeria · Uetikon am See</small>
+<small class="k">Ristorante · Pizzeria · Uetikon am See</small>
 <h1>Al solito<br><i>posto.</i></h1>
-<p>«Am gewohnten Ort» – italienische Küche von Vincenzo Gatto und Team. Mittags, abends und zum Mitnehmen.</p>
-</div></header></div>
+<p>Echte italienische Küche am gewohnten Ort – von Vincenzo Gatto und seinem Team. Mittags, abends und zum Mitnehmen.</p>
+<a class="btn" href="https://www.mylocalina.ch/widget/?id=1457ee04-e3f7-4cd0-942c-736e0ab21431" target="_blank" rel="noopener">Tisch reservieren</a><a class="btn o" href="karte/">Speisekarte</a>
+</div></header>
 <section class="dish"><div class="img" style="background-image:url('https://static.wixstatic.com/media/2e37d1_64079ff160a14a909f838bdf5aaf8260~mv2_d_3648_2432_s_4_2.jpg/v1/fill/w_1600,h_1070,al_c,q_85,enc_auto/2e37d1_64079ff160a14a909f838bdf5aaf8260~mv2_d_3648_2432_s_4_2.jpg')"></div>
-<div class="txt"><span>Aus der Küche</span><h2>Italienisch kochen.<br>Wie immer.</h2><p>Hier kommt Ihr Lieblingsgericht gross ins Bild – mit zwei Sätzen, warum Ihre Gäste es immer wieder bestellen.</p></div></section>
-<section class="carta"><h2>La Carta</h2><p class="sub">Alle Karten direkt auf der Seite – kein PDF mehr.</p><div class="row rowwrap"><b>Speisekarte</b><span class="dots"></span><em>Pasta, Fisch & Klassiker</em><p>Die ganze Karte als Text – lesbar auf jedem Handy.</p></div><div class="row rowwrap"><b>Pizza</b><span class="dots"></span><em>auch zum Mitnehmen</em><p>Bestellen per Telefon, abholen an der Tramstrasse.</p></div><div class="row rowwrap"><b>Tagesmenü</b><span class="dots"></span><em>jeden Mittag</em><p>Wird hier jede Woche aktualisiert.</p></div><div class="row rowwrap"><b>Saisonale Karte</b><span class="dots"></span><em>z. B. Wild-Menü</em><p>Erscheint, sobald die Saison beginnt.</p></div><div class="row rowwrap"><b>Weinkarte</b><span class="dots"></span><em>italienische Weine</em><p>Passend zu jedem Gericht.</p></div><div class="row rowwrap"><b>Bankett</b><span class="dots"></span><em>Feste & Firmenessen</em><p>Anfragen direkt per Telefon.</p></div></section>
-<section class="quote"><p>«Bei Vincenzo und Ben geniesst man nicht nur hervorragende Speisen, man wird verwöhnt.»</p><small>Gästebewertung auf local.ch</small></section>
-<section class="visit"><div class="ph" style="background-image:url('https://static.wixstatic.com/media/0da912_83049a66be3c456290c65ab6392f2086~mv2.jpg/v1/fill/w_1200,h_900,al_c,q_85,enc_auto/0da912_83049a66be3c456290c65ab6392f2086~mv2.jpg')"></div>
-<div class="info"><h2>Besuchen Sie uns</h2>
-<table><tr><td>Montag</td><td>geschlossen</td></tr><tr><td>Dienstag – Samstag</td><td>11:00–14:00 · 17:30–22:00</td></tr><tr><td>Sonntag</td><td>geschlossen</td></tr></table>
-<p>Tramstrasse 5, 8707 Uetikon am See</p>
-<a class="btn" href="tel:+41434665627">Tisch reservieren</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Al+solito+posto+Tramstrasse+5+Uetikon+am+See" target="_blank" rel="noopener">Route</a>
+<div class="txt"><small class="k">Aus der Küche</small><h2>Italienisch kochen.<br>Wie immer.</h2>
+<p>Hausgemachte Pasta, Pizza aus dem Ofen, Fleisch und Fisch nach italienischer Art – mit Liebe, Leidenschaft und guten Zutaten.</p>
+<a class="btn g" href="karte/" style="align-self:flex-start">Zur Speisekarte</a></div></section>
+<section class="sec"><h2>La Carta</h2><p class="sub">Alles, was bei uns auf den Tisch kommt.</p>
+<div class="cards">
+<a href="karte/#vorspeisen"><b>Antipasti</b><span>Carpaccio, Burrata, Bruschetta und mehr</span><em>Ansehen →</em></a>
+<a href="karte/#pasta"><b>Pasta & Risotto</b><span>Von Carbonara bis Tagliatelle mit Steinpilzen</span><em>Ansehen →</em></a>
+<a href="karte/#hauptspeisen"><b>Secondi</b><span>Ossobuco, Lamm, Zander und Galletto</span><em>Ansehen →</em></a>
+<a href="karte/#pizze"><b>Pizze</b><span>Über 25 Sorten – auch glutenfrei und zum Mitnehmen</span><em>Ansehen →</em></a>
+<a href="karte/#tagesmenue"><b>Mittagsmenü</b><span>Jeden Mittag neue Gerichte</span><em>Ansehen →</em></a>
+<a href="karte/#wein"><b>Weinkarte</b><span>Italienische Weine aus allen Regionen</span><em>Ansehen →</em></a>
 </div></section>
-<div style="background:#111;color:#aaa;font:12px Arial,sans-serif;text-align:center;padding:10px">Website-Entwurf: <a href="https://frameforgebussines-web.github.io/frameforge-website/" style="color:#e6c27a">FrameForge</a></div>
+<section class="quote"><p>«Bei Vincenzo und Ben geniesst man nicht nur hervorragende Speisen, man wird verwöhnt.»</p><small>Gästebewertung auf local.ch</small></section>
+<section class="story"><div class="ph" style="background-image:url('https://static.wixstatic.com/media/2e37d1_453cd6d361e142f6a7981cc7bade1c1a~mv2_d_3648_2432_s_4_2.jpg/v1/fill/w_1000,h_1100,al_c,q_85,enc_auto/2e37d1_453cd6d361e142f6a7981cc7bade1c1a~mv2_d_3648_2432_s_4_2.jpg')"></div>
+<div><small class="k" style="color:#9b2c1f">Über uns</small><h2>Vincenzo Gatto</h2>
+<p>Mit dem «Al solito posto» hat sich Küchenchef Vincenzo Gatto einen lang gehegten Traum erfüllt. Er bringt rund 30 Jahre Erfahrung mit, gesammelt in bekannten italienischen Restaurants in Italien und der Schweiz.</p>
+<p>Die Basis jedes Gerichts ist die echte italienische Küche. Was unsere Spezialitäten besonders macht: Liebe, Leidenschaft, Fröhlichkeit, Professionalität und Qualität.</p>
+<p>Lassen Sie sich am «gewohnten Ort» von unserem Team verwöhnen.</p></div></section>
+<section class="band"><small class="k">Feste & Anlässe</small><h2>Bankette und Feiern</h2>
+<p>Geburtstag, Familienfest oder Firmenessen – wir kochen für Ihren Anlass. Rufen Sie uns an, wir stellen Ihnen gerne ein Menü zusammen.</p>
+<a class="btn" href="tel:+41434665627">043 466 56 27</a><a class="btn o" href="kontakt/">Anfrage senden</a></section>
+<section class="visit"><div class="ph" style="background-image:url('https://static.wixstatic.com/media/0da912_83049a66be3c456290c65ab6392f2086~mv2.jpg/v1/fill/w_1200,h_900,al_c,q_85,enc_auto/0da912_83049a66be3c456290c65ab6392f2086~mv2.jpg')"></div>
+<div class="info"><h2>Besuchen Sie uns</h2><table class="h"><tr><td>Montag</td><td>geschlossen</td></tr><tr><td>Dienstag – Samstag</td><td>11:00–14:00 · 17:30–22:00</td></tr><tr><td>Sonntag</td><td>geschlossen</td></tr></table>
+<p style="margin-bottom:10px">Tramstrasse 5, 8707 Uetikon am See</p>
+<a class="btn" href="https://www.mylocalina.ch/widget/?id=1457ee04-e3f7-4cd0-942c-736e0ab21431" target="_blank" rel="noopener">Tisch reservieren</a><a class="btn o" style="color:#9b2c1f" href="https://www.google.com/maps/search/?api=1&query=Al+solito+posto+Tramstrasse+5+Uetikon+am+See" target="_blank" rel="noopener">Route</a>
+</div></section>
+</div>
+<footer><div class="r">
+<div><b>Al solito posto</b>Ristorante · Pizzeria<br>Tramstrasse 5, 8707 Uetikon am See<br><a href="tel:+41434665627">043 466 56 27</a></div>
+<div><b>Öffnungszeiten</b>Dienstag – Samstag<br>11:00–14:00 · 17:30–22:00<br>Sonntag & Montag geschlossen</div>
+<div><b>Reservation</b><a href="https://www.mylocalina.ch/widget/?id=1457ee04-e3f7-4cd0-942c-736e0ab21431" target="_blank" rel="noopener">Online reservieren</a><br>oder telefonisch<br><a href="kontakt/">Kontakt & Anfahrt</a></div>
+</div><p style="text-align:center;margin-top:34px;opacity:.6;font-size:.8rem">© Ristorante Al solito posto · Website-Entwurf: <a href="https://frameforgebussines-web.github.io/frameforge-website/">FrameForge</a></p></footer>
+<div class="callbar"><a href="tel:+41434665627">Anrufen</a><a href="https://www.mylocalina.ch/widget/?id=1457ee04-e3f7-4cd0-942c-736e0ab21431" target="_blank" rel="noopener">Reservieren</a></div>
 </body></html>
